@@ -1,4 +1,4 @@
-# Projet Académique Node/NestJS - Users API  - Smail Chemlali
+# Projet Académique Node/NestJS - Users API  - Linda Touil
 
 
 ## 📚 Contexte Académique
@@ -96,7 +96,7 @@ app.useGlobalPipes(new ValidationPipe({ whitelist: true, forbidNonWhitelisted: t
 
 **Professeur :** Ameni Hajri  
 **Matière :** Javascript côté serveur  
-**Développeur :** Smail Chemlali
+**Développeur :** Linda Touil
 
 ---
 
